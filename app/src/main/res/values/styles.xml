@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Kiberzapis" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FFD500</item>
+        <item name="android:navigationBarColor">#FFFFFFFF</item>
+        <item name="android:windowBackground">#FFFFFFFF</item>
+    </style>
+</resources>

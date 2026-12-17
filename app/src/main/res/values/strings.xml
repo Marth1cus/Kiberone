@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">КиберЗапись</string>
+    <string name="legal_information">Правовая информация</string>
+    <string name="legal_privacy_policy">Политика конфиденциальности</string>
+    <string name="legal_terms">Пользовательское соглашение</string>
+    <string name="legal_browser_unavailable">Не удалось открыть ссылку. Проверьте, что на устройстве установлен браузер.</string>
+    <string name="legal_terms_first_login">Ознакомьтесь с редакцией соглашения от 9 декабря 2026 г. и примите её для входа в аккаунт.</string>
+    <string name="legal_accept_terms">Принять соглашение</string>
+    <string name="legal_account_removal">Запросить удаление аккаунта</string>
+    <string name="legal_account_removal_instructions">Направьте запрос на endun777@yandex.ru. Оператор свяжется с вами для подтверждения запроса. Пароль в письме указывать не нужно.</string>
+    <string name="legal_open_email">Открыть почту</string>
+    <string name="legal_email_unavailable">Почтовое приложение недоступно. Укажите адрес вручную в своём почтовом сервисе.</string>
+</resources>
