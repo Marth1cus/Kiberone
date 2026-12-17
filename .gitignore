@@ -27,9 +27,20 @@ render.experimental.xml
 # Keystore files
 *.jks
 *.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
 
-# Google Services (e.g. APIs or Firebase)
+# Google Services (не нужен для RuStore-варианта)
 google-services.json
+
+# Серверные секреты и локальные ключи
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
 
 # Android Profiling
 *.hprof
